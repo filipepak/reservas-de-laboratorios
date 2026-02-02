@@ -1,0 +1,41 @@
+# =========================
+# Configurações sensíveis
+# =========================
+.env
+config.php
+app/config/database.php
+
+# =========================
+# Dependências
+# =========================
+/vendor
+/node_modules
+
+# =========================
+# Uploads de usuários
+# =========================
+/public/uploads
+
+# =========================
+# Cache e logs
+# =========================
+*.log
+/cache
+/tmp
+storage
+sessions
+
+# =========================
+# IDE / Sistema
+# =========================
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+
+# =========================
+# Arquivos temporários
+# =========================
+*.bak
+*.swp
+*.tmp
