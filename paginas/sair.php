@@ -1,0 +1,2 @@
+<?php
+sair_sistema();
